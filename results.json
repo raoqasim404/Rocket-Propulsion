@@ -1,0 +1,106 @@
+{
+ "n_total": 102,
+ "groups": [
+  {
+   "group": "Hydrolox",
+   "n": 33,
+   "min": 411.0,
+   "q1": 438.0,
+   "median": 446.0,
+   "q3": 453.0,
+   "max": 470.0,
+   "mean": 444.4727,
+   "sd": 13.3758,
+   "cv": 3.0094,
+   "outliers": [
+    "RS-68A"
+   ]
+  },
+  {
+   "group": "Hypergolic",
+   "n": 18,
+   "min": 280.5,
+   "q1": 301.5,
+   "median": 315.65,
+   "q3": 317.75,
+   "max": 340.0,
+   "mean": 311.7944,
+   "sd": 14.3474,
+   "cv": 4.6016,
+   "outliers": []
+  },
+  {
+   "group": "Kerolox",
+   "n": 32,
+   "min": 302.0,
+   "q1": 315.5,
+   "median": 335.05,
+   "q3": 339.4,
+   "max": 359.0,
+   "mean": 328.6625,
+   "sd": 15.8185,
+   "cv": 4.813,
+   "outliers": []
+  },
+  {
+   "group": "Methalox",
+   "n": 2,
+   "min": 340.0,
+   "q1": 345.5,
+   "median": 351.0,
+   "q3": 356.5,
+   "max": 362.0,
+   "mean": 351.0,
+   "sd": 15.5563,
+   "cv": 4.432,
+   "outliers": []
+  },
+  {
+   "group": "Solid",
+   "n": 17,
+   "min": 253.0,
+   "q1": 272.0,
+   "median": 279.06,
+   "q3": 283.6,
+   "max": 295.2,
+   "mean": 277.8035,
+   "sd": 10.3704,
+   "cv": 3.733,
+   "outliers": [
+    "SLV-1"
+   ]
+  }
+ ],
+ "shape": {
+  "isp_skew": 0.4707,
+  "isp_kurt": -1.3166,
+  "thrust_skew": 2.8973,
+  "logthrust_skew": -0.3885
+ },
+ "test": {
+  "mean_a": 444.4727,
+  "mean_b": 328.6625,
+  "diff": 115.8102,
+  "sw_p_a": 0.3355,
+  "sw_p_b": 0.1263,
+  "levene_p": 0.1926,
+  "method": "Student's t-test",
+  "t": 31.909,
+  "p": 0.0,
+  "df": 63.0,
+  "d": 7.9166,
+  "ci_low": 108.5575,
+  "ci_high": 123.063,
+  "power": 1.0,
+  "type2": 0.0,
+  "alpha": 0.05
+ },
+ "probs": {
+  "p_high": 0.3235,
+  "p_hydro_given_high": 1.0,
+  "p_hydro": 0.3235,
+  "binom_n": 10,
+  "binom_p_ge5": 0.1935,
+  "p_normal_gt450": 0.3397
+ }
+}

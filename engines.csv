@@ -1,0 +1,103 @@
+engine,group,isp,thrust_kn
+BE-3U,Hydrolox,445,941.5
+CE-20,Hydrolox,434,196.5
+CE-7.5,Hydrolox,454,73.5
+LE-5B-3,Hydrolox,447,137
+LE-9,Hydrolox,425,1471
+RD-0146D,Hydrolox,470,68.6
+RL10A-4-2,Hydrolox,451,99.2
+RL10B-2,Hydrolox,465.5,110.1
+RL10C-1,Hydrolox,450,101.8
+RS-25,Hydrolox,452.3,2279
+Vinci,Hydrolox,457,180
+YF-73,Hydrolox,420,44.2
+YF-75,Hydrolox,438,78.5
+YF-75D,Hydrolox,442.6,88.4
+YF-77,Hydrolox,428,700
+YF-79,Hydrolox,455.2,250
+YF-90,Hydrolox,453,2200
+HM7A,Hydrolox,443,61.7
+HM7B,Hydrolox,446,64.8
+J-2,Hydrolox,421,1033.1
+J-2X,Hydrolox,448,1310
+LE-5,Hydrolox,450,103
+LE-5A,Hydrolox,452,121.5
+LE-7,Hydrolox,446,1078
+LE-7A,Hydrolox,438,1098
+RD-0120,Hydrolox,455,1962
+RD-56,Hydrolox,462,69.6
+RS-2200,Hydrolox,455,2201
+RS-68A,Hydrolox,411,3558.6
+RS-83,Hydrolox,446,3300
+Vulcain HM-60,Hydrolox,439,1113
+Vulcain 2,Hydrolox,429,1359
+XRS-2200,Hydrolox,439,1184
+Helix,Kerolox,350,100
+Merlin 1D FT,Kerolox,311,914
+Merlin Vacuum 1D,Kerolox,348,981
+Miranda,Kerolox,305,1023
+NK-33A,Kerolox,331,1680
+RD-0124,Kerolox,359,294.3
+RD-107A,Kerolox,320.2,1019.9
+RD-108A,Kerolox,320.6,921.8
+RD-171M,Kerolox,337.2,7904.2
+RD-180,Kerolox,338.4,4152.1
+RD-191,Kerolox,337.5,2084.9
+RD-801,Kerolox,336,1339.3
+RD-809K,Kerolox,352,98.1
+RD-810,Kerolox,335.5,2104.9
+RD-870,Kerolox,340,876.7
+Rutherford,Kerolox,311,24.9
+Rutherford Vacuum,Kerolox,343,25.8
+SCE-200,Kerolox,335,2030
+YF-100,Kerolox,335.1,1339.5
+YF-115,Kerolox,341.5,182.4
+Lightning 1,Kerolox,322,70.1
+Kestrel,Kerolox,317,31
+F-1,Kerolox,304,7770
+F-1A,Kerolox,303,8989
+Merlin 1C,Kerolox,311,723
+Merlin Vacuum 1C,Kerolox,336,413.6
+RD-8,Kerolox,342,78.5
+RD-117,Kerolox,316,978
+RD-118,Kerolox,314,1000.3
+RD-181,Kerolox,339.2,2085
+RS-27A,Kerolox,302,1054.2
+RS-84,Kerolox,324,5036
+BE-4,Methalox,340,2846.9
+M10,Methalox,362,98
+AJ10-190,Hypergolic,316,26.7
+Aestus,Hypergolic,324,30
+Aestus II,Hypergolic,340,55.4
+RD-276,Hypergolic,315.8,1831.9
+RD-861K,Hypergolic,330,77.6
+YF-22B,Hypergolic,298,738.4
+YF-40,Hypergolic,303,103
+YF-50D,Hypergolic,315.5,6.5
+RD-264,Hypergolic,318,4521
+RD-270,Hypergolic,322,6710
+RD-275,Hypergolic,316,1831.9
+RD-843,Hypergolic,315.5,2.5
+RD-854,Hypergolic,317,78.7
+RD-855,Hypergolic,292,328
+RD-856,Hypergolic,280.5,54.2
+TR-201,Hypergolic,301,41.9
+VTR-10,Hypergolic,311,47
+OTRAG CRPU,Hypergolic,297,30
+GEM 63,Solid,279.06,1662.7
+GEM 63XL,Solid,280.3,2025.7
+P120,Solid,279,4650
+S139,Solid,269,4860
+S200,Solid,274.5,5150
+SLS SRB,Solid,267,16000
+SLV-1,Solid,253,502.6
+SRB-A3,Solid,283.6,2305
+Zefiro 9A,Solid,295.2,314
+Zefiro 40,Solid,293.5,1304
+AJ-60A,Solid,275,1270
+P80,Solid,280,3015
+P230,Solid,286,6996
+Shuttle SRB,Solid,268,14000
+SRB-A,Solid,280,2250
+UA1207,Solid,272,7116
+Zefiro 23,Solid,287.5,1122
