@@ -181,3 +181,27 @@ footer{background:#122635;color:#cad5d0;padding:43px 0 36px}
 @media(max-width:900px){.engine-hero .wrap{width:65%;margin-left:0;padding-left:clamp(20px,5vw,76px);padding-right:0}}
 @media(max-width:640px){.engine-hero .wrap{width:100%;padding-inline:23px}}
 @media(max-width:900px){.engine-hero-model{opacity:.52}}
+
+/* Visualization upgrade: larger instrument stages, stronger depth, and clearer model hierarchy. */
+.chart-stage{height:560px;border:1px solid #bfcac2;background:radial-gradient(ellipse at 48% 40%,rgba(255,255,255,.82),transparent 57%),linear-gradient(145deg,#e1e7e0 0%,#f6f5ef 46%,#dce4df 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 -28px 45px rgba(37,75,87,.045),0 12px 30px rgba(23,47,61,.055)}
+.chart-stage:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.2;background-image:linear-gradient(rgba(40,80,91,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(40,80,91,.14) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(180deg,transparent,#000 16%,#000 82%,transparent)}
+.chart-stage canvas{z-index:0}
+.chart-stage .chart-hint{left:20px;bottom:17px;z-index:4;padding:8px 11px;background:rgba(247,247,239,.85);border:1px solid rgba(141,160,151,.42);color:#516b72;letter-spacing:.11em;box-shadow:0 4px 12px rgba(28,54,67,.06)}
+.chart-tooltip{border:1px solid rgba(233,163,95,.6);box-shadow:0 14px 30px rgba(15,35,48,.24)}
+.panel:has(.chart-stage){box-shadow:0 15px 42px rgba(24,51,63,.06)}
+.overview-chart{height:440px;margin-top:26px}
+.histogram-stage{height:520px}
+.method-stage{height:480px}
+.bell{height:clamp(520px,60vw,700px);background:radial-gradient(ellipse at 50% 60%,#f6f6ef 0%,#e5ece5 56%,#cfddd8 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),inset 0 -24px 40px rgba(21,55,66,.08)}
+.engine-hero{min-height:660px}.engine-hero-model{width:55%;right:0}.planet-frame{height:455px;box-shadow:0 20px 44px rgba(18,42,55,.16)}
+.chart-foot{font-size:10px;color:#536b70}.axis-summary{background:rgba(246,247,239,.82);padding:9px 11px;border:1px solid rgba(141,160,151,.45);box-shadow:0 4px 16px rgba(28,54,67,.08)}
+@media(max-width:900px){.engine-hero{min-height:600px}.engine-hero-model{width:56%}.chart-stage{height:500px}.overview-chart{height:410px}.histogram-stage{height:470px}.method-stage{height:440px}.bell{height:560px}}
+@media(max-width:640px){.chart-stage{height:390px}.overview-chart{height:350px}.histogram-stage{height:400px}.method-stage{height:390px}.engine-hero{min-height:560px}.engine-hero-model{width:100%;height:330px}.planet-frame{height:320px}.bell{height:470px}.chart-stage:before{background-size:40px 40px}.chart-stage .chart-hint{left:9px;right:9px;bottom:9px;font-size:8px}.axis-summary{max-width:48%;font-size:8px}.chart-foot{font-size:8px}}
+.bell canvas{display:block;width:100%;height:100%;touch-action:none}
+/* Use the full physical stage for every engine model (including the injector face). */
+.bell canvas{display:block;width:100%;height:100%;touch-action:none}
+
+/* Mobile fitting: keep intrinsic WebGL dimensions and long footer text from widening the page. */
+.bell{width:100%;min-width:0}.bell canvas{position:absolute;inset:0}.footer-inner>*{min-width:0;max-width:100%}.footer-note{overflow-wrap:anywhere}.nav-links{min-width:0;flex:1}.nav-inner{min-width:0}
+@media(max-width:900px){.dual>div{min-width:0}.model-legend{justify-content:flex-start;min-width:0}.model-legend span{min-width:0}}
+@media(max-width:640px){.spec-table{table-layout:fixed;max-width:100%}.spec-table td{overflow-wrap:anywhere}}
